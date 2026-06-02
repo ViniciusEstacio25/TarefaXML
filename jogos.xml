@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><torneio>
+    <jogo id="1">
+    <jogador1>Carlos Alcaraz</jogador1>
+    <jogador2>Novak Djokovic</jogador2>
+    <placar>6-4 3-6 7-5</placar>
+    <quadra>Central</quadra>
+    </jogo>
+
+    <jogo id="2">
+    <jogador1>Rafael Nadal</jogador1>
+    <jogador2>Roger Federer</jogador2>
+    <placar>7-6 6-7 6-4</placar>
+    <quadra>Central</quadra>
+    </jogo>
+</torneio>
